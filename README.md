@@ -1,40 +1,25 @@
-# Hi, I'm Mitali                     
+# Hi, I'm Mitali 👋
 
-**Senior Data Science Engineer** specializing in modern cloud data platforms, enterprise data governance, and production-grade agentic AI systems. 
-
-I focus on engineering high-throughput AWS data architectures, building scalable self-service infrastructure, robust lineage tracking, and automated decision engines across complex transactional and unstructured domains.
-
----
-
-###  Technical Ecosystem & Core Competencies          
-
-| Domain | Technologies & Capabilities |
-| :--- | :--- |
-| **Languages & Core** | PySpark, SQL, FastAPI, REST APIs, JSON Schemas |
-| **Data Infrastructure & Cloud** | AWS (S3, Athena, Glue, QuickSight), Databricks (Delta Lake), Apache Airflow, dbt, MySQL, Terraform (IaC), Neo4j |
-| **AI Systems & Orchestration** | Agentic AI (CrewAI, LangChain), RAG Evaluation, Vector Databases, XGBoost, SHAP, AWS Bedrock / PartyRock |
-| **Data Governance & Quality** | OpenMetadata, OpenDataDiscovery (ODD), Data Contracts, Automated Lineage, Data Quality Frameworks, Collibra |
+## AI/ML & Data Engineer
+Dynamic AI/ML & Data Engineer with expertise in building enterprise-grade data platforms, distributed pipelines, and production agentic AI systems.
 
 ---
 
-###  Highlighted Technical Repositories
-
-*  **[Data-Platform](https://github.com/mitalidaduria/Data-Platform)** — Multi-layer enterprise data platform featuring dbt models, AWS S3 / Athena query layers, Terraform IaC, and Apache Airflow orchestration.
-*  **[FinPulse-Market_agent](https://github.com/mitalidaduria/FinPulse-Market_agent)** — Multi-agent financial intelligence system orchestrating autonomous research and market analytics workflows.
-*  **[Ecommerce-domain-nlp](https://github.com/mitalidaduria/Ecommerce-domain-nlp)** — Scalable text classification and semantic parsing framework for multi-category e-commerce product catalogs.
-*  **[payment-fraud-ml](https://github.com/mitalidaduria/payment-fraud-ml)** — End-to-end real-time anomaly detection pipeline using XGBoost, SHAP explainability, and FastAPI microservices.
-*  **[nlp-payments-lab](https://github.com/mitalidaduria/nlp-payments-lab)** — Enterprise NLP framework covering classic TF-IDF, BERT fine-tuning, and LLM-driven retrieval agents.
-*  **[Network-graph-intelligence](https://github.com/mitalidaduria/Network-graph-intelligence)** — Graph database modeling using Cypher for complex relational network intelligence.
+### 🛠 Core Stack & Technical Skills
+- **Core Stack:** PySpark, SQL, Python, Databricks, AWS, LangGraph, RAG evaluation
+- **Cloud & Data Architecture:** AWS (S3, EMR, Redshift, Glue, Lambda), Databricks, Lakehouse Architecture
+- **AI/ML & LLM Engineering:** LangGraph, RAG evaluation, Vector Databases, Prompt Engineering
 
 ---
 
-###  Open Source & Ecosystem Contributions
-
-* **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)**: Authored comprehensive guides and architectural patterns for ML model governance, training data lineage, custom metrics tracking, and automated alert workflows ([PR #31058](https://github.com/open-metadata/OpenMetadata/pull/31058)).
-* **[ODD Platform](https://github.com/opendatadiscovery/odd-platform)**: Developed end-to-end data lineage tracking integration scenarios for open-source data discovery tools.
+### 🚀 Featured Builds
+- **[payment-fraud-ml](https://github.com/mitalidaduria/payment-fraud-ml)** — End-to-end real-time payment fraud detection system leveraging machine learning models and scalable data pipelines.
+- **[RetailPulse](https://github.com/mitalidaduria/RetailPulse)** — Enterprise retail analytics & data platform built with PySpark, SQL, and cloud infrastructure.
+- **[FinPulse v2 / LangGraph workflow](https://github.com/mitalidaduria/FinPulse-v2)** — Advanced agentic financial intelligence workflow built using LangGraph and robust RAG evaluation framework.
+- **[ai-ml-engineer](https://github.com/mitalidaduria/ai-ml-engineer)** — Production-grade AI/ML repository featuring end-to-end ML architecture templates, model evaluation, and workflow automation.
 
 ---
 
-###  Connect & Technical Writing
-
-[LinkedIn](https://www.linkedin.com/in/mitalidaduria/) • [Technical Blog](https://medium.com/@daduriamitali)
+### 🔗 Connect & Technical Writing
+- [LinkedIn](https://www.linkedin.com/in/mitalidaduria/)
+- [Technical Blog](https://medium.com/@daduriamitali)
